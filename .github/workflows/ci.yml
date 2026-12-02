@@ -117,7 +117,7 @@ jobs:
 
       - name: Desktop — AUR packages
         # README also installs storytold-office and storytold-suite. Skipped here: the two
-        # metapackages pull 10 AUR Rust apps, each a release build with LTO, together an
+        # metapackages pull 10 AUR Rust apps, each a release build, together an
         # estimated 80 to 150 minutes on a job that takes about 10 (SPEC PK5).
         run: |
           sudo -u builder bash -euc '
