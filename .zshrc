@@ -17,6 +17,15 @@ alias grep="grep --color=auto"
 # activate the shared python venv (~/.venv) on demand; not auto-sourced
 alias venv='source ~/.venv/bin/activate'
 
+# git and GitHub shorthands
+alias ftch='git fetch --all --prune'
+alias pull='git pull --ff-only'
+alias push='git push'
+alias clne='gh repo clone'
+alias ghpr='gh pr create'
+alias gadd='git add -A'
+alias gcmt='git commit -m'
+
 # zoxide: frecency dir-jump, the maintained successor to the abandoned fasd. `--cmd j`
 # preserves the old `j` habit — `j <q>` cd's to the top-ranked match, `ji <q>` opens an
 # fzf picker (needs the fzf binary). Directories only: fasd's file commands (f/a/s/sf/sd)
