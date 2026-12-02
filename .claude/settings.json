@@ -213,7 +213,10 @@
       "Edit(~/Documents/outbox/**)",
       "Bash(rm *Documents/outbox*)",
       "Bash(mv *Documents/outbox*)",
-      "Bash(cp * *Documents/outbox*)"
+      "Bash(cp * *Documents/outbox*)",
+      "Bash(push:*)",
+      "Bash(gcmt:*)",
+      "Bash(ghpr:*)"
     ],
     "defaultMode": "bypassPermissions"
   },
