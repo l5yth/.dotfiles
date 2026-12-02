@@ -10,6 +10,10 @@
     SPDX-FileCopyrightText: <year> <holder>
     SPDX-License-Identifier: <ID>
 - Use each file's native comment syntax.
+- Copyright year: from 1 December, headers already carry the following year:
+  `<first year>-<next year>` (from 2026-12-01, `2026` becomes `2026-2027`).
+  Only in files a change creates or modifies; untouched files keep their years.
+  File headers only, not a copyright notice a program prints.
 
 ## Tests
 - Unit-test line coverage floor: 100%. The floor, not the target.
