@@ -39,10 +39,10 @@ jobs:
         run: |
           pacman -S --noconfirm --needed \
             base base-devel linux linux-firmware dhcpcd iwd curl unzip zsh vim \
-            xorg xorg-xinit i3 dex ttf-dejavu man-pages man-db dmenu polkit \
+            ttf-dejavu man-pages man-db polkit \
             xdg-utils nodejs npm rustup python git rsync zoxide fzf tmux \
             zsh-syntax-highlighting openssh keychain pass pinentry ruby btop \
-            terminator cronie zsh-autosuggestions nmap ufw zsh-completions
+            cronie zsh-autosuggestions nmap ufw zsh-completions
           ufw default deny incoming
           ufw default allow outgoing
 
@@ -105,6 +105,7 @@ jobs:
 
       - name: Desktop — official packages
         run: |
+          pacman -S --noconfirm --needed xorg xorg-xinit i3 dex dmenu terminator
           pacman -S --noconfirm --needed \
             syncthing hplip cups cups-pdf brightnessctl bluez bluez-utils \
             pipewire pipewire-alsa pipewire-pulse pipewire-jack wireplumber \

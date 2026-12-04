@@ -5,11 +5,12 @@ Arch Linux dotfiles for a Dracula-themed i3 desktop.
 ## Base
 
 ```bash
-sudo pacman -S base base-devel linux linux-firmware dhcpcd iwd curl unzip zsh vim xorg xorg-xinit i3 dex man-pages man-db dmenu polkit xdg-utils rustup python git rsync zoxide fzf tmux zsh-syntax-highlighting openssh keychain pass pinentry ruby btop terminator cronie zsh-autosuggestions nmap ufw zsh-completions
+sudo pacman -S base base-devel linux linux-firmware dhcpcd iwd curl unzip zsh vim man-pages man-db polkit xdg-utils rustup python git rsync zoxide fzf tmux zsh-syntax-highlighting openssh keychain pass pinentry ruby btop cronie zsh-autosuggestions nmap ufw zsh-completions
 sudo ufw default deny incoming
 sudo ufw default allow outgoing
-sudo systemctl enable --now dhcpcd iwd cronie ufw ntp
+sudo systemctl enable --now dhcpcd iwd cronie ufw
 sudo timedatectl set-ntp true
+timedatectl timesync-status | head -5
 mkdir -p ~/.src/l5yth
 git clone --recursive https://github.com/l5yth/.dotfiles.git ~/.src/l5yth/.dotfiles
 ~/.src/l5yth/.dotfiles/install.sh
@@ -51,6 +52,7 @@ pikaur -S claude-code
 ## Desktop
 
 ```bash
+sudo pacman -S xorg xorg-xinit i3 dex dmenu terminator
 sudo pacman -S syncthing hplip cups cups-pdf brightnessctl bluez bluez-utils pipewire pipewire-alsa pipewire-pulse pipewire-jack wireplumber alsa-utils ranger papirus-icon-theme scrot atril shotwell caja engrampa meld code obsidian signal-desktop element-desktop speedcrunch firefox thunderbird protonmail-bridge protonmail-bridge-core eom libreoffice-fresh vlc pavucontrol pasystray krita xdg-desktop-portal xdg-desktop-portal-gtk mate-utils typst jre-openjdk-headless
 sudo systemctl enable --now bluetooth syncthing@$USER
 systemctl --user enable --now pipewire wireplumber
