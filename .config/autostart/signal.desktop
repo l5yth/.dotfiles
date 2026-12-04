@@ -1,5 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Signal
-Exec=signal-desktop --start-in-tray
-X-GNOME-Autostart-enabled=true
