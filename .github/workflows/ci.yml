@@ -105,8 +105,8 @@ jobs:
 
       - name: Desktop — official packages
         run: |
-          pacman -S --noconfirm --needed xorg xorg-xinit i3 dex dmenu terminator
           pacman -S --noconfirm --needed \
+            xorg xorg-xinit i3 dex dmenu terminator \
             syncthing hplip cups cups-pdf brightnessctl bluez bluez-utils \
             pipewire pipewire-alsa pipewire-pulse pipewire-jack wireplumber \
             alsa-utils ranger ttf-fira-code noto-fonts noto-fonts-emoji \
