@@ -63,6 +63,6 @@ When the feature is done, have a fresh instance review against the amended spec-
 
     claude -p "Review this repository strictly against ~/.src/.spec/$org/$repo/$branch/$org/$repo/ACCEPTANCE.md, including the new feature section AND the prior criteria. List every failure." \
       --permission-mode default \
-      --allowedTools "Read" "Grep" "Glob" "Bash(git ls-files:*)" "Bash(git branch:*)" "Bash(grep:*)" "Bash(wc:*)" "Bash(ls:*)" "Bash(test:*)" "Bash(npm run:*)" "Bash(npm test:*)" "Bash(node --test:*)" \
+      --allowedTools "Read" "Grep" "Glob" "Bash(git ls-files:*)" "Bash(git branch:*)" "Bash(grep:*)" "Bash(wc:*)" "Bash(ls:*)" "Bash(test:*)" "Bash(npm run:*)" "Bash(npm test:*)" "Bash(node --test:*)" "Bash(cargo fmt --check:*)" "Bash(cargo clippy:*)" "Bash(cargo test:*)" "Bash(cargo llvm-cov:*)" "Bash(cargo doc:*)" "Bash(cargo tree:*)" "Bash(reuse lint:*)" \
       --disallowedTools "Edit" "Write" "NotebookEdit"
 

@@ -52,7 +52,7 @@ When all buckets are done, have a second, fresh instance review the result again
 
     claude -p "Review this repository strictly against ~/.src/.spec/$org/$repo/$branch/$org/$repo/ACCEPTANCE.md. List every failure." \
       --permission-mode default \
-      --allowedTools "Read" "Grep" "Glob" "Bash(git ls-files:*)" "Bash(git branch:*)" "Bash(git status:*)" "Bash(git log:*)" "Bash(git diff:*)" "Bash(git show:*)" "Bash(git ls-tree:*)" "Bash(git rev-parse:*)" "Bash(git hash-object:*)" "Bash(grep:*)" "Bash(wc:*)" "Bash(ls:*)" "Bash(test:*)" "Bash(sha256sum:*)" "Bash(npm run:*)" "Bash(npm test:*)" "Bash(node --test:*)" \
+      --allowedTools "Read" "Grep" "Glob" "Bash(git ls-files:*)" "Bash(git branch:*)" "Bash(git status:*)" "Bash(git log:*)" "Bash(git diff:*)" "Bash(git show:*)" "Bash(git ls-tree:*)" "Bash(git rev-parse:*)" "Bash(git hash-object:*)" "Bash(grep:*)" "Bash(wc:*)" "Bash(ls:*)" "Bash(test:*)" "Bash(sha256sum:*)" "Bash(npm run:*)" "Bash(npm test:*)" "Bash(node --test:*)" "Bash(cargo fmt --check:*)" "Bash(cargo clippy:*)" "Bash(cargo test:*)" "Bash(cargo llvm-cov:*)" "Bash(cargo doc:*)" "Bash(cargo tree:*)" "Bash(reuse lint:*)" \
       --disallowedTools "Edit" "Write" "NotebookEdit"
 
 This command cannot run criteria that need an interpreter or a domain tool (`python3`, `vipsheader`, a build). For those, use the subagent, told to change nothing.

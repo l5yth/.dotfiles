@@ -59,6 +59,8 @@
 - Each question reads alone: it names what it decides and the items it covers, and puts
   the recommended option first. A report or diff it needs sits in the message before it
   or in an option's preview.
+- A decision that a spec or handoff reserves for the owner lists its options in
+  the spec's order, with no recommendation.
 - A subagent's question reaches the user the same way: the main session asks it in the
   dialog.
 
